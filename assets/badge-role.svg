@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="120" viewBox="0 0 800 120" role="img" aria-label="ROLE: IT APPRENTICE">
+  <title>ROLE: IT APPRENTICE</title>
+  <defs>
+    <clipPath id="roundClip">
+      <rect width="800" height="120" rx="8" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#roundClip)">
+    <rect x="0" y="0" width="260" height="120" fill="#555555" />
+    <rect x="260" y="0" width="540" height="120" fill="#0D9488" />
+  </g>
+  <g fill="#FFFFFF" text-anchor="middle" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" text-rendering="geometricPrecision">
+    <text x="130" y="74" font-size="38" font-weight="400" letter-spacing="6">ROLE</text>
+    <text x="530" y="74" font-size="38" font-weight="700" letter-spacing="5">IT APPRENTICE</text>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="120" viewBox="0 0 800 120" role="img" aria-label="BASED IN: SWITZERLAND">
+  <title>BASED IN: SWITZERLAND</title>
+  <defs>
+    <clipPath id="roundClip">
+      <rect width="800" height="120" rx="8" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#roundClip)">
+    <rect x="0" y="0" width="310" height="120" fill="#555555" />
+    <rect x="310" y="0" width="490" height="120" fill="#14B8A6" />
+  </g>
+  <g fill="#FFFFFF" text-anchor="middle" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" text-rendering="geometricPrecision">
+    <text x="155" y="74" font-size="38" font-weight="400" letter-spacing="5">BASED IN</text>
+    <text x="555" y="74" font-size="38" font-weight="700" letter-spacing="5">SWITZERLAND</text>
+  </g>
+</svg>

@@ -31,24 +31,6 @@
   <img src="./assets/divider.svg" width="100%" alt="Turquoise Divider" />
 </p>
 
-### About Me
-
-- Hi, I'm **Lara**
-- I love playing **soccer** and I love to go on **sidequests** with my friends
-
-<br/>
-
-<!-- Custom Animated Turquoise Motto Card -->
-<p align="center">
-  <img src="./assets/motto.svg" width="100%" alt="Do what you love and love what you do" />
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="Turquoise Divider" />
-</p>
-
 ### GitHub Stats
 
 <p align="center">
